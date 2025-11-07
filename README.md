@@ -1,7 +1,7 @@
 # E-Wallet  - React Native Expo App
 
 
-📦 [Download Android APK](https://github.com/safoh-sassa/e-wallet/releases/download/V1/e-wallet-V1.apk)
+📦 [Download Android APK](https://github.com/safoh-sassa/e-wallet/releases/download/v1/e-wallet-V1.apk)
 
 
 ## Features
