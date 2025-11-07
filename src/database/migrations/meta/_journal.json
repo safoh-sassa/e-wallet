@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1761854615422,
+      "tag": "0000_misty_gorilla_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1761857381288,
+      "tag": "0001_exotic_wallop",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1761912210003,
+      "tag": "0002_yummy_taskmaster",
+      "breakpoints": true
+    }
+  ]
+}

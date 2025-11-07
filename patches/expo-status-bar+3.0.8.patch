@@ -1,0 +1,34 @@
+diff --git a/node_modules/expo-status-bar/src/NativeStatusBarWrapper.tsx b/node_modules/expo-status-bar/src/NativeStatusBarWrapper.tsx
+index 1111111..2222222 100644
+--- a/node_modules/expo-status-bar/src/NativeStatusBarWrapper.tsx
++++ b/node_modules/expo-status-bar/src/NativeStatusBarWrapper.tsx
+@@
+-import React from 'react';
++import * as React from 'react';
+diff --git a/node_modules/expo-status-bar/tsconfig.json b/node_modules/expo-status-bar/tsconfig.json
+index 3333333..4444444 100644
+--- a/node_modules/expo-status-bar/tsconfig.json
++++ b/node_modules/expo-status-bar/tsconfig.json
+@@
+-{
+-  "extends": "expo-module-scripts/tsconfig.base",
+-  "compilerOptions": {
+-    "jsx": "react",
+-    "outDir": "./build",
+-    "declaration": true,
+-    "emitDeclarationOnly": true
+-  },
+-  "include": ["./src"],
+-  "exclude": ["**/__mocks__/*", "**/__tests__/*", "**/__rsc_tests__/*"]
+-}
++{
++  "compilerOptions": {
++    "jsx": "react",
++    "esModuleInterop": true,
++    "allowSyntheticDefaultImports": true,
++    "skipLibCheck": true,
++    "declaration": false
++  },
++  "include": ["./src"],
++  "exclude": ["**/__mocks__/*", "**/__tests__/*", "**/__rsc_tests__/*"]
++}
